@@ -31,8 +31,6 @@ python -m jupyter lab
 
 Open a notebook from the table and choose **Run All**. The plots appear inline. To export PDF and PNG files, set `SAVE_FIGURES = True` in the first code cell and run the notebook again. Exports go to a `plots` directory beside the repository. Fonts and final layout can differ from the typeset figures.
 
-The notebooks were tested with Python 3.11.7 and the package versions in [requirements.txt](requirements.txt).
-
 ## Reading the data
 
 Throughout the files, `N` counts fermionic modes, `eta` counts particles, and `epsilon` denotes the target error. Columns ending in `_se` report one standard error. Blank entries represent unavailable or inapplicable values.
@@ -43,12 +41,49 @@ Throughout the files, `N` counts fermionic modes, `eta` counts particles, and `e
 - **Figure 8.** Each system has 43 × 43 entries indexed from zero. The error is the magnitude of the difference between complex covariance entries. The notebook checks the stored errors and reports the maximum and root-mean-square discrepancies.
 - **Table II.** The CSV preserves the precision of the source values. An `unresolved` relative difference means the calculation cannot distinguish the difference from numerical rounding error.
 
+## Dependencies
+
+| Package | Tested version |
+| ------- | -------------- |
+| Python | 3.11.7 |
+| NumPy | 1.26.4 |
+| pandas | 2.2.2 |
+| Matplotlib | 3.8.4 |
+| IPython | 8.20.0 |
+| ipykernel | 6.28.0 |
+| JupyterLab | 4.0.11 |
+
+The Python package versions are pinned in [requirements.txt](requirements.txt).
+
 ## Citation
 
-Please cite the [paper](https://arxiv.org/abs/2606.30601) and identify the dataset revision you used. A link to a specific commit records the exact CSV files and notebooks. The [citation metadata](CITATION.cff) includes the paper as a related work.
+If you use these data or plotting notebooks, please cite both the paper and this repository.
 
-## License and contact
+```bibtex
+@article{koizumi2026provably,
+  title={Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry},
+  author={Koizumi, Yuki and Wada, Kaito and Takama, Toshinori P and Yoshioka, Nobuyuki},
+  journal={arXiv preprint arXiv:2606.30601},
+  year={2026}
+}
+```
 
-The [MIT License](LICENSE) covers the CSV data and the notebooks. Please open an issue for questions about the data or plotting code.
+For the repository citation, see [CITATION.cff](CITATION.cff) and include the commit identifier of the revision you used.
 
-OpenAI Codex assisted with organizing the data, preparing the plotting notebooks and writing the documentation.
+## License
+
+MIT. See [LICENSE](LICENSE).
+
+## AI-assisted development
+
+OpenAI Codex was used to organize the CSV files and to generate and revise the
+plotting code and documentation in this repository. All four notebooks were
+run independently, and the eight plots were compared with the original
+plotting notebook's output. These checks verify that the figures can be
+redrawn from the supplied data. They do not independently validate the
+underlying calculations or simulations. The authors are responsible for the
+scientific interpretation of the results.
+
+## Contact
+
+For questions, please open an issue or reach out to **Yuki Koizumi** (<koizumi-yuki903@g.ecc.u-tokyo.ac.jp>).
