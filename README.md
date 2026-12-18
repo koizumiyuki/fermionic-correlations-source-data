@@ -1,12 +1,8 @@
 # Source data for “Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry”
 
-Yuki Koizumi, Kaito Wada, Toshinori P. Takama, and Nobuyuki Yoshioka
+This directory contains the source data for Figures 1–8 and Table II of our paper [*Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry*](https://arxiv.org/abs/2606.30601), along with Jupyter notebooks for reproducing the figures. The figure numbers follow the December 2026 manuscript and may differ from those in earlier preprints.
 
-[Paper on arXiv](https://arxiv.org/abs/2606.30601) · [Data files](CSV/) · [Citation](CITATION.cff) · [MIT license](LICENSE)
-
-## Data availability
-
-The [CSV directory](CSV/) contains the numerical data for Figures 1–8 and Table II. The figure numbers follow the December 2026 manuscript and may differ from earlier preprints. Each notebook reads the corresponding CSV files and redraws the figures independently. The files contain summary statistics, analytical values and plotting coordinates. Individual measurement records and the simulations that generated the estimates are outside the scope of this repository.
+Each notebook independently reads the corresponding [CSV files](CSV/), which contain summary statistics, analytical values and plotting coordinates. The repository does not include individual measurement records or the simulation code used to generate the estimates.
 
 | Results | Source data | Plotting notebook |
 | --- | --- | --- |
