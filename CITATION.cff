@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite this dataset and the associated paper. Include the commit identifier of the revision used."
+type: dataset
+title: 'Source data for "Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry"'
+authors:
+  - family-names: Koizumi
+    given-names: Yuki
+repository-code: "https://github.com/koizumiyuki/fermionic-correlations-source-data"
+url: "https://github.com/koizumiyuki/fermionic-correlations-source-data"
+license: MIT
+abstract: "Numerical source data for Figures 1–8 and Table II, together with Jupyter notebooks for redrawing the figures."
+keywords:
+  - fermionic correlations
+  - classical shadows
+  - reduced density matrices
+  - quantum measurement
+references:
+  - type: article
+    status: preprint
+    title: "Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry"
+    authors:
+      - family-names: Koizumi
+        given-names: Yuki
+      - family-names: Wada
+        given-names: Kaito
+      - family-names: Takama
+        given-names: Toshinori P.
+      - family-names: Yoshioka
+        given-names: Nobuyuki
+    year: 2026
+    url: "https://arxiv.org/abs/2606.30601"
