@@ -1,6 +1,6 @@
 # Source data for “Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry”
 
-This directory contains the source data for Figures 1–8 and Table II of our paper [*Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry*](https://arxiv.org/abs/2606.30601), along with Jupyter notebooks for reproducing the figures. The figure numbers follow the December 2026 manuscript and may differ from those in earlier preprints.
+This directory contains the source data for Figures 1–8 and Table II of our paper [*Provably Efficient Learning of Fermionic Correlations under Particle-Number Symmetry*](https://arxiv.org/abs/2606.30601), along with Jupyter notebooks for reproducing the figures.
 
 Each notebook independently reads the corresponding [CSV files](CSV/), which contain summary statistics, analytical values and plotting coordinates. The repository does not include individual measurement records or the simulation code used to generate the estimates.
 
